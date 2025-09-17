@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9fafa;
+}
+
+.header-content {
+    background: #fff ;
+   display: flex;
+   justify-content: space-between; 
+   margin-top: 40px;
+   border-radius: 15px;
+   box-shadow: 0.2rem 5px 5px #acacac;
+   padding: 15px;
+}
+
+.header-content button {
+    border-radius: 10px;
+    background: #dddddd;
+    width: 50px;
+    height: 50px;
+    border: none;
+}
+
+.body-header {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.body-header .body-header--btn button{
+    margin-left: 10px;
+}
+
+/* CARDS */
+
+.main-cards--grid {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(400px, 1fr));
+    min-width: 100%;
+    column-gap: 20px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card-header .card-header--text {
+
+}
+
+.card-header .card-header--text p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #686868;
+}
+
+.card-footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+ /* UTILITY */
+
+ .container {
+    margin: auto;
+    width: 80%;
+ }
+
+ .card {
+    margin-top: 20px;
+    padding: 10px;
+    height: 180px;
+    width: 400px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0.2rem 2px 1px #acacac;
+ }
+
+  /* BUTTONS */
+
+  .btn-primary {
+    background: #fff;
+    text-align: center;
+    padding: 3px 10px;
+    border-radius: 60px;
+    width: fit-content;
+    height: 2rem;
+    border: 1px solid #bdafaf;
+    cursor: pointer;
+  }
+
+  .btn-primary.active {
+    background: red;
+    color: #fff;
+  }
+
+  /* SWITCH */
+
+input[type="checkbox"] {
+  display: none;
+}
+
+.switch-container {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 1.8rem;
+}
+
+.switch-container label {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.switch-container label::before {
+  content: "";
+  position: absolute;
+  height: 26px;
+  width: 26px;
+  left: 0.15em;
+  bottom: 0.1em;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + label {
+  background-color: #f32121; /* Цвет фона при включении */
+}
+
+input:checked + label::before {
+  transform: translateX(1.8rem);
+}
