@@ -6,16 +6,23 @@
 
 body {
     background: #e9fafa;
+    font-family: 'Noto Sans', sans-serif;
 }
 
 .header-content {
-    background: #fff ;
+   background: #fff ;
    display: flex;
+   align-content:baseline ;
    justify-content: space-between; 
    margin-top: 40px;
    border-radius: 15px;
-   box-shadow: 0.2rem 5px 5px #acacac;
+    border: 1px solid #bdafaf;
    padding: 15px;
+}
+
+.header-content a {
+    height: fit-content;
+    width: fit-content;
 }
 
 .header-content button {
@@ -24,6 +31,7 @@ body {
     width: 50px;
     height: 50px;
     border: none;
+    cursor: pointer;
 }
 
 .body-header {
@@ -42,8 +50,11 @@ body {
     margin-top: 2rem;
     display: grid;
     grid-template-columns: repeat(3, minmax(400px, 1fr));
-    min-width: 100%;
     column-gap: 20px;
+    row-gap: 20px;
+    justify-content: center;
+    width: 100%;
+    
 }
 
 .card-header {
@@ -53,7 +64,7 @@ body {
 }
 
 .card-header .card-header--text {
-
+  min-height: 130px;
 }
 
 .card-header .card-header--text p {
@@ -76,13 +87,13 @@ body {
  }
 
  .card {
-    margin-top: 20px;
-    padding: 10px;
-    height: 180px;
-    width: 400px;
+    padding: 13px;
+    height: 100%;
+    min-height: 200px;
+    max-width: 100%;
     background: white;
     border-radius: 15px;
-    box-shadow: 0.2rem 2px 1px #acacac;
+    border: 1px solid #bdafaf;
  }
 
   /* BUTTONS */
@@ -96,6 +107,14 @@ body {
     height: 2rem;
     border: 1px solid #bdafaf;
     cursor: pointer;
+    font-weight: bold;
+
+  }
+
+  .btn-primary:hover {
+    background: #bdafaf;;
+    transition: 0.8s;
+    border: 1px solid #929292;;
   }
 
   .btn-primary.active {
@@ -112,8 +131,8 @@ input[type="checkbox"] {
 .switch-container {
   position: relative;
   display: inline-block;
-  width: 60px;
-  height: 1.8rem;
+  width: 55px;
+  height: 1.82rem;
 }
 
 .switch-container label {
@@ -133,17 +152,43 @@ input[type="checkbox"] {
   position: absolute;
   height: 26px;
   width: 26px;
-  left: 0.15em;
-  bottom: 0.1em;
+  left: 0.17em;
+  bottom: 0.11em;
   background-color: white;
   transition: .4s;
   border-radius: 50%;
 }
 
 input:checked + label {
-  background-color: #f32121; /* Цвет фона при включении */
+  background-color: #f32121; 
 }
 
 input:checked + label::before {
-  transform: translateX(1.8rem);
+  transform: translateX(1.55em);
+}
+
+@media (max-width: 670px) {
+  body {
+    align-items: center;
+  }
+
+  .header-content {
+    padding: 10px;
+  }
+
+  .body-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .body-header .body-header--btn {
+    margin-top: 20px;
+  }
+
+  .main-cards--grid {
+    display: flex;
+    flex-direction: column;
+    
+  }
 }
