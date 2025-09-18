@@ -167,6 +167,8 @@ input:checked + label::before {
   transform: translateX(1.55em);
 }
 
+
+
 @media (max-width: 670px) {
   body {
     align-items: center;
@@ -190,5 +192,62 @@ input:checked + label::before {
     display: flex;
     flex-direction: column;
     
+  }
+}
+
+@media (min-width: 1980px) {
+  .body-header {
+    width: 100%;
+  }
+
+  .main-cards--grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(400px, 600px));
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 600px;
+  }
+}
+
+@media (min-width: 3000px) {
+  .body-header {
+    width: 100%;
+  }
+
+  .main-cards--grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(400px, 600px));
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 600px;
+  }
+}
+
+@media (min-width: 5000px) {
+
+
+  .body-header {
+    width: 100%;
+  }
+
+  .main-cards--grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(600px, 800px));
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 600px;
+  }
+
+  .card-header .card-header--text {
+    min-width: 500px;
   }
 }
