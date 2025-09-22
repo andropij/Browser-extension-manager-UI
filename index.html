@@ -1,233 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Browser-extension-manager-UI</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="js" href="main.js">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-</head>
-<body>
-    <header>
-        <section class="container">
-            <div class="header-content">
-                <img src="images/logo.svg" alt="logo">
-                <button><img src="images/icon-moon.svg" alt="" class="dark"></button>
-            </div>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Browser-extension-manager-UI</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header>
+            <section class="container">
+                <div class="header-content">
+                    <img src="images/logo.svg" alt="logo" />
+                    <button>
+                        <img
+                            id="sun"
+                            src="images/icon-moon.svg"
+                            alt=""
+                            class="dark"
+                        />
+                    </button>
+                </div>
+            </section>
+        </header>
+        <section class="main-cards container">
+            <section class="body-header">
+                <h1>Extensions List</h1>
+                <div class="body-header--btn">
+                    <button class="btn-primary" type="active">All</button>
+                    <button class="btn-primary">Active</button>
+                    <button class="btn-primary">Inactive</button>
+                </div>
+            </section>
+            <section class="main-cards--grid">
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-devlens.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>DevLens</h2>
+                            <p>
+                                Quicly nspect page layouts and visualize element
+                                boundaries.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-style-spy.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>StyleSpy</h2>
+                            <p>
+                                Instantly analyze and copy CSS from any webpage
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch1"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch1"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-speed-boost.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>SpeedBoost</h2>
+                            <p>
+                                Optimizes browser resource usage to accelerate
+                                page loading.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch2"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch2"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-json-wizard.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>JSONWizard</h2>
+                            <p>
+                                Formats, validates, and prettifies JSON
+                                responses in-browser.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch3"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch3"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-tab-master-pro.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>TabMaster Pro</h2>
+                            <p>
+                                Organizes browser tabs into groups and sessions.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch4"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch4"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-viewport-buddy.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>ViewportBuddy</h2>
+                            <p>
+                                Simulates various screen resolutions directly
+                                within the browser.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch5"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch5"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-markup-notes.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>Markup Notes</h2>
+                            <p>
+                                Enables annotation and notes directly onto
+                                webpages for collaborative debugging.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch6"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch6"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-grid-guides.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>GridGuides</h2>
+                            <p>
+                                Overlay customizable grids and alignment guides
+                                on any webpage.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch7"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch7"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-palette-picker.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>Palette Picker</h2>
+                            <p>
+                                Instantly extracts color palettes from any
+                                webpage.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch8"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch8"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-link-checker.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>LinkChecker</h2>
+                            <p>
+                                Scans and highlights broken links on any page.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch9"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch9"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-dom-snapshot.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>DOM Snapshot</h2>
+                            <p>Capture and export DOM structures quickly</p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch10"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch10"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <a href="#"
+                            ><img src="images/logo-console-plus.svg" alt=""
+                        /></a>
+                        <div class="card-header--text">
+                            <h2>ConsolePlus</h2>
+                            <p>
+                                Enhanced developer console with advanced
+                                filtering and logging.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn-primary">Remove</button>
+                        <div class="switch-container">
+                            <input
+                                type="checkbox"
+                                id="mySwitch11"
+                                role="switch"
+                                aria-checked="false"
+                            />
+                            <label for="mySwitch11"></label>
+                        </div>
+                    </div>
+                </div>
+            </section>
         </section>
-    </header>
-    <section class="main-cards container">
-        <section class="body-header">
-            <h1>Extensions List</h1>
-            <div class="body-header--btn">
-                <button class="btn-primary" type="active">All</button>
-                <button class="btn-primary">Active</button>
-                <button class="btn-primary">Inactive</button>
-            </div>
-        </section>
-        <section class="main-cards--grid">
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-devlens.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>DevLens</h2>
-                        <p>Quicly nspect page layouts and visualize element boundaries.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch" role="switch" aria-checked="false">
-                        <label for="mySwitch"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-style-spy.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>StyleSpy</h2>
-                        <p>Instantly analyze and copy CSS from any webpage</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch1" role="switch" aria-checked="false">
-                        <label for="mySwitch1"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-speed-boost.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>SpeedBoost</h2>
-                        <p>Optimizes browser resource usage to accelerate page loading.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch2" role="switch" aria-checked="false">
-                        <label for="mySwitch2"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-json-wizard.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>JSONWizard</h2>
-                        <p>Formats, validates, and prettifies JSON responses in-browser.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch3" role="switch" aria-checked="false">
-                        <label for="mySwitch3"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-tab-master-pro.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>TabMaster Pro</h2>
-                        <p>Organizes browser tabs into groups and sessions.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch4" role="switch" aria-checked="false">
-                        <label for="mySwitch4"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-viewport-buddy.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>ViewportBuddy</h2>
-                        <p>Simulates various screen resolutions directly within the browser.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch5" role="switch" aria-checked="false">
-                        <label for="mySwitch5"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-markup-notes.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>Markup Notes</h2>
-                        <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch6" role="switch" aria-checked="false">
-                        <label for="mySwitch6"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-grid-guides.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>GridGuides</h2>
-                        <p> Overlay customizable grids and alignment guides on any webpage.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch7" role="switch" aria-checked="false">
-                        <label for="mySwitch7"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-palette-picker.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>Palette Picker</h2>
-                        <p>Instantly extracts color palettes from any webpage.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch8" role="switch" aria-checked="false">
-                        <label for="mySwitch8"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-link-checker.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>LinkChecker</h2>
-                        <p>Scans and highlights broken links on any page.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch9" role="switch" aria-checked="false">
-                        <label for="mySwitch9"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-dom-snapshot.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2>DOM Snapshot</h2>
-                        <p>Capture and export DOM structures quickly</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch10" role="switch" aria-checked="false">
-                        <label for="mySwitch10"></label>
-                    </div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <a href="#"><img src="images/logo-console-plus.svg" alt=""></a>
-                    <div class="card-header--text">
-                        <h2> ConsolePlus</h2>
-                        <p>Enhanced developer console with advanced filtering and logging.</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <button class="btn-primary">Remove</button>
-                    <div class="switch-container">
-                        <input type="checkbox" id="mySwitch11" role="switch" aria-checked="false">
-                        <label for="mySwitch11"></label>
-                    </div>
-                </div>
-            </div>
-            
-        </section>
-    </section>
-    <script src="https://kit.fontawesome.com/a01e93c95d.js" crossorigin="anonymous"></script>
-</body>
+        <script
+            src="https://kit.fontawesome.com/a01e93c95d.js"
+            crossorigin="anonymous"
+        ></script>
+        <script type="text/javascript" src="main.js"></script>
+    </body>
 </html>
